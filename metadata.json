@@ -1,0 +1,10 @@
+{
+  "name": "OCR aneything ",
+  "description": "Mobile-first live camera handwriting scanner and desktop split-view OCR workspace with multi-page capture, 1-tap sharing, PWA installability, and optional 4-digit PIN protection.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
